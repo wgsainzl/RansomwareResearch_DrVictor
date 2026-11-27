@@ -80,7 +80,7 @@ RNG = np.random.default_rng(42)
 #   ~/Desktop/Research/Resultados_ALL/cryptsky/xxx_pcm_1.csv
 # Se puede cambiar sin tocar el código con la variable de entorno PCM_DATA_DIR.
 DATA_DIR = Path(os.environ.get("PCM_DATA_DIR",
-                               Path.home() / "Desktop" / "Research" / "Resultados_ALL"))
+                               Path.home() / "Desktop" / "Research" / "Resultados_ALL_vm4"))
 
 FS = 10.0                  # Frecuencia de muestreo: 10 muestras por segundo (PCM cada 0.1 s)
 
